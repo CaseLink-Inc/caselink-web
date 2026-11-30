@@ -251,6 +251,14 @@ is. Colour may vary per piece; the structure may not.
 
 ## Recent significant changes (most recent first)
 
+- **PageSpeed round 3** (2026-11-30): mobile was 86 with LCP 3.3-3.8s, the
+  hero image waiting ~1.2s to paint after it had downloaded. Calendly's
+  widget.css was a render-blocking stylesheet on a third-party origin in
+  every page's critical path; components/Calendly.tsx now loads its CSS and
+  JS on demand (BookCallButton warms it on hover, focus or touch). Do not put
+  <link rel="stylesheet"> to another origin back in the layout. Satoshi is
+  `preload: false`: five preloads were sharing bandwidth with the critical
+  stylesheet, and without them each page fetches only the faces it renders.
 - **PageSpeed round 2** (2026-11-30): third-party scripts moved off the
   critical path. GA4 and the LeadConnector tracker are `lazyOnload`; the
   chat widget is injected by an inline loader in app/layout.tsx on the first

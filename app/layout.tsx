@@ -5,7 +5,6 @@ import Nav from "@/components/Nav";
 import Footer from "@/components/Footer";
 import RevealInit from "@/components/RevealInit";
 import ScrollReset from "@/components/ScrollReset";
-import Calendly from "@/components/Calendly";
 import "./globals.css";
 
 // Only the faces the site renders, as WOFF2 (about 134 KB in all, down from
@@ -14,9 +13,15 @@ import "./globals.css";
 // Light is unused. Italic appears only as <em> in articles, so the other
 // italics fall back to synthesized slant. Black renders the two weight-800
 // headings (.nf-code, .res-featured-body h2).
+// preload: false. Five preloads (134 KB) downloaded alongside the
+// render-blocking stylesheet and slowed it on mobile, which held back the
+// first paint and the hero (PageSpeed LCP). Without preload the faces are
+// fetched once the stylesheet is in; text shows in next/font's
+// metric-matched fallback until then, so the swap does not shift layout.
 const satoshi = localFont({
   variable: "--font-satoshi",
   display: "swap",
+  preload: false,
   src: [
     { path: "../public/fonts/Satoshi-Regular.woff2", weight: "400", style: "normal" },
     { path: "../public/fonts/Satoshi-Italic.woff2", weight: "400", style: "italic" },
@@ -182,7 +187,6 @@ export default function RootLayout({
         <Footer />
         <RevealInit />
         <ScrollReset />
-        <Calendly />
 
         {/* Google Analytics 4 (gtag.js). lazyOnload: it still records every
             visit, but after the page has loaded, because on mobile its
