@@ -9,7 +9,7 @@ import { SIGNUP_URL } from "@/lib/urls";
 
 const SITE = "https://www.caselink.net";
 const DESCRIPTION =
-  "HIPAA-compliant dental referral software and referral management for every specialty: endodontists, orthodontists, periodontists, oral surgeons, and prosthodontists, plus general dentists and DSOs. Free for referring general dentists.";
+  "HIPAA-compliant dental referral software for endodontists, orthodontists, periodontists, oral surgeons, and prosthodontists. Free for referring GPs.";
 
 export const metadata: Metadata = {
   title: "Dental Referral Software for Specialists",

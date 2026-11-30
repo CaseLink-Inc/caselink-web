@@ -363,7 +363,7 @@ const catalog: Resource[] = [
       ],
     },
     title: "Paperless dental referrals: replacing the fax and the referral pad",
-    metaTitle: "Paperless dental referrals: replacing fax and referral pads · CaseLink",
+    metaTitle: "Paperless dental referrals: replace fax and paper pads · CaseLink",
     excerpt:
       "Where paper referral pads and faxed referrals break down, what a digital referral changes, and five steps to move your office to paperless referrals.",
     thumbnail: "/resources/paperless-dental-referrals-card.jpg",

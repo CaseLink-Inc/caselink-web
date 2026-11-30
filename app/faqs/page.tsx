@@ -9,7 +9,7 @@ import { SIGNUP_URL } from "@/lib/urls";
 
 const SITE = "https://www.caselink.net";
 const DESCRIPTION =
-  "Answers to common questions about CaseLink, the HIPAA-compliant dental referral management platform: how dentists and specialists refer to each other, pricing, BAAs, security, setup, DSOs, and how it works alongside Dentrix, Eaglesoft, and Open Dental.";
+  "Answers about CaseLink, the dental referral management platform: pricing, BAAs, security, DSOs, and working alongside Dentrix, Eaglesoft, and Open Dental.";
 
 export const metadata: Metadata = {
   title: "Dental Referral Management Platform FAQs",

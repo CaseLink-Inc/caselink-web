@@ -31,7 +31,7 @@ const siteName = "CaseLink";
 const GA_MEASUREMENT_ID = "G-L5HM3LDBHB";
 const siteTitle = "CaseLink · Dental Referral Management Platform for Dentists & Specialists";
 const siteDescription =
-  "CaseLink is a HIPAA-compliant dental referral management platform where general dentists and specialists refer to each other, share x-rays and records, and track every referral in one shared workspace. Free for GPs.";
+  "HIPAA-compliant dental referral management platform. General dentists and specialists refer to each other, share x-rays, and track every case. Free for GPs.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),

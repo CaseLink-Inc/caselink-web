@@ -61,7 +61,7 @@ export default function ContactPage() {
             <div className="info-card">
               <div className="info-card-head">
                 <div className="info-card-icon"><DsIcon name="caselink-email" size={44} alt="An envelope in frosted glass: email the CaseLink team." /></div>
-                <div><h4>Email</h4><div className="info-sub">For everything</div></div>
+                <div><h3>Email</h3><div className="info-sub">For everything</div></div>
               </div>
               <p>The fastest way to reach a real person on our team.</p>
               <a href="mailto:support@caselink.net">support@CaseLink.net</a>
@@ -69,7 +69,7 @@ export default function ContactPage() {
             <div className="info-card">
               <div className="info-card-head">
                 <div className="info-card-icon"><DsIcon name="caselink-call" size={44} alt="A handset in frosted glass: call the CaseLink team." /></div>
-                <div><h4>Phone</h4><div className="info-sub">Office hours, ET</div></div>
+                <div><h3>Phone</h3><div className="info-sub">Office hours, ET</div></div>
               </div>
               <p>Prefer a call. Reach our team Monday through Friday, 9 to 5.</p>
               <a href="tel:+17035543449">+1 (703) 554-3449</a>
@@ -77,7 +77,7 @@ export default function ContactPage() {
             <div className="info-card">
               <div className="info-card-head">
                 <div className="info-card-icon"><DsIcon name="caselink-appointment" size={44} alt="A calendar in frosted glass: book a CaseLink overview call." /></div>
-                <div><h4>CaseLink Overview</h4><div className="info-sub">15 minutes, online</div></div>
+                <div><h3>CaseLink Overview</h3><div className="info-sub">15 minutes, online</div></div>
               </div>
               <p>Pick a time that works for you. We will walk through a real referral end to end.</p>
               <BookCallButton className="info-card-link">Pick a time</BookCallButton>

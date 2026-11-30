@@ -12,7 +12,7 @@ import Breadcrumbs from "@/components/Breadcrumbs";
 export const metadata: Metadata = {
   title: { absolute: "About CaseLink · Building the link dentistry has been missing" },
   description:
-    "CaseLink began with a simple observation. Dentists are some of the most connected professionals in healthcare, yet the digital tools connecting their practices have not caught up. Meet Nick Campbell and the team building the network.",
+    "Dentists are some of the most connected professionals in healthcare, yet their tools have not caught up. Meet Nick Campbell and the team building CaseLink.",
   alternates: { canonical: "/about" },
   openGraph: {
     title: "About CaseLink",
@@ -196,21 +196,21 @@ export default function AboutPage() {
               <div className="num">
                 <MarketStat target={30} suffix="%" />
               </div>
-              <h4>of referrals never reach treatment</h4>
+              <h3>of referrals never reach treatment</h3>
               <p>Patients drop off between the GP and the specialist, often without either side knowing.</p>
             </div>
             <div className="market-stat alt reveal" style={{ transitionDelay: ".1s" }}>
               <div className="num">
                 <MarketStat prefix="<" target={2} start={50} suffix="%" />
               </div>
-              <h4>of practices use a dedicated referral tool</h4>
+              <h3>of practices use a dedicated referral tool</h3>
               <p>The category exists for medical referrals. In dentistry it is still wide open.</p>
             </div>
             <div className="market-stat alt2 reveal" style={{ transitionDelay: ".2s" }}>
               <div className="num">
                 <MarketStat text="Days" />
               </div>
-              <h4>not minutes, to close the loop</h4>
+              <h3>not minutes, to close the loop</h3>
               <p>Outcome reports travel back by fax or phone, when they travel back at all.</p>
             </div>
           </div>

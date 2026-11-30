@@ -251,6 +251,20 @@ is. Colour may vary per piece; the structure may not.
 
 ## Recent significant changes (most recent first)
 
+- **20-point SEO checklist audit** (2026-11-30): heading order fixed so
+  every indexable page goes H1 -> H2 -> H3 with no skips (footer column
+  titles h5 -> h2, contact info h4 -> h3 and form h3 -> h2, stat/timeline/
+  slider/Related h4 -> h3, `/resources` cards render h2 via
+  `ResourceCard headingLevel={2}`, "More from the library" h3 -> h2). CSS
+  selectors were moved with the tags, so nothing changes visually. Keep
+  this order when adding sections. Meta descriptions on core pages trimmed
+  to 160 chars or less (Google cuts longer ones). `/login`, `/signup`,
+  `/dashboard` stubs now `noindex` with self canonicals. The PNG inside
+  `logo-primary.svg`, `logo-primary-white.svg` and `logo-mark.svg` was
+  re-encoded as a 192/512px WebP: nav logo 136 KB -> 6 KB, mark 310 KB ->
+  10 KB, same look. Article publisher logo in BlogPosting JSON-LD now
+  points at `/logo-square-512.png`. Image alt audit: every `<img>` has an
+  alt attribute (empty only on decorative art). Internal links: 0 broken.
 - **Endo referrer-churn article + article data blocks** (2026-11-12):
   `why-gps-stop-referring-to-endodontists` (Specialists), drafted from the
   J Endod 2026 abstract (Karia, Hong and Kim) plus the 2026 AAE referral

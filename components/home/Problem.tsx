@@ -10,13 +10,13 @@ export default function Problem() {
         <div className="problem-stats-row cols-2">
           <div className="big-stat reveal">
             <div className="num">30%</div>
-            <h4>of referrals never reach treatment</h4>
+            <h3>of referrals never reach treatment</h3>
             <p>Patients drop off between the GP and the specialist, often without anyone knowing.</p>
             <div className="src">Industry research</div>
           </div>
           <div className="big-stat alt reveal" style={{ transitionDelay: ".1s" }}>
             <div className="num">&lt;2%</div>
-            <h4>use a dedicated referral tool</h4>
+            <h3>use a dedicated referral tool</h3>
             <p>The category exists for medical referrals. In dentistry, it is wide open.</p>
             <div className="src">US dental practices</div>
           </div>

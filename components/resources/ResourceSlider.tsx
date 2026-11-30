@@ -23,7 +23,7 @@ export default function ResourceSlider({
             <span className="res-slider-num" aria-hidden="true">
               {i + 1}
             </span>
-            <h4>{c.title}</h4>
+            <h3>{c.title}</h3>
             <p>{c.body}</p>
           </article>
         ))}

@@ -10,13 +10,18 @@ import {
 export default function ResourceCard({
   r,
   reveal = true,
+  headingLevel = 3,
 }: {
   r: Resource;
+  // 2 on /resources, where the cards sit directly under the page H1; 3 where
+  // they sit under a section H2 ("More from the library").
+  headingLevel?: 2 | 3;
   // Scroll-reveal animation. Disable inside client-filtered grids, where cards
   // re-render on filter change and the reveal observer never re-observes them
   // (they'd stay invisible until a refresh).
   reveal?: boolean;
 }) {
+  const Title = headingLevel === 2 ? "h2" : "h3";
   return (
     <Link
       href={`/resources/${r.slug}`}
@@ -46,7 +51,7 @@ export default function ResourceCard({
         <span className="res-cat">{r.category}</span>
       </div>
       <div className="res-card-body">
-        <h3>{r.title}</h3>
+        <Title>{r.title}</Title>
         <p>{r.excerpt}</p>
         <div className="res-meta">
           <span>{formatResourceDate(r.date)}</span>

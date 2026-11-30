@@ -39,7 +39,7 @@ export default function Footer() {
               pages sat in different columns. Each group now carries its
               own heading and the order inside it is deliberate. */}
           <div className="foot-col">
-            <h5>Pages</h5>
+            <h2>Pages</h2>
             <ul>
               <li><Link href="/" className={isActive("/") ? "on" : ""}>Home</Link></li>
               <li><Link href="/about" className={isActive("/about") ? "on" : ""}>About</Link></li>
@@ -48,7 +48,7 @@ export default function Footer() {
             </ul>
           </div>
           <div className="foot-col">
-            <h5>Solutions</h5>
+            <h2>Solutions</h2>
             <ul>
               <li><Link href="/dental-referral-management" className={isActive("/dental-referral-management") ? "on" : ""}>Referral management</Link></li>
               <li><Link href="/referral-software/general-dentists" className={isActive("/referral-software/general-dentists") ? "on" : ""}>For general dentists</Link></li>
@@ -57,7 +57,7 @@ export default function Footer() {
             </ul>
           </div>
           <div className="foot-col">
-            <h5>More</h5>
+            <h2>More</h2>
             <ul>
               <li><Link href="/faqs" className={isActive("/faqs") ? "on" : ""}>FAQs</Link></li>
               {/* The articles have been live and indexed all along; only
@@ -72,7 +72,7 @@ export default function Footer() {
             </ul>
           </div>
           <div className="foot-col">
-            <h5>Legal</h5>
+            <h2>Legal</h2>
             <ul>
               <li><Link href="/privacy" className={isActive("/privacy") ? "on" : ""}>Privacy</Link></li>
               <li><Link href="/terms" className={isActive("/terms") ? "on" : ""}>Terms</Link></li>

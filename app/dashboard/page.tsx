@@ -1,8 +1,19 @@
+import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import {
   Plus, Grid, ChatBubble, CheckList, ArrowRight,
 } from "@/components/icons";
+
+// Stub app shell (the real product is app.caselink.net). Kept out of search:
+// robots.txt already disallows it, and noindex covers any engine that finds
+// it through a link. Self-canonical so it never inherits the home canonical.
+export const metadata: Metadata = {
+  title: "Dashboard preview",
+  alternates: { canonical: "/dashboard" },
+  robots: { index: false, follow: false },
+};
+
 
 const referrals = [
   { initials: "MS", av: "a1", name: "Maria Santos", to: "Dr. Lee, Orthodontics", pill: "active", pillLabel: "Active", time: "2 min ago" },

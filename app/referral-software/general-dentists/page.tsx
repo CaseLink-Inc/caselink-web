@@ -20,7 +20,7 @@ import { SIGNUP_URL } from "@/lib/urls";
 const SITE = "https://www.caselink.net";
 const PATH = "/referral-software/general-dentists";
 const DESCRIPTION =
-  "Free dental referral software for general dentists. Send referrals to any specialist with x-rays and notes attached, track every patient you refer, and get outcome reports back. HIPAA compliant, BAA on signup.";
+  "Free dental referral software for general dentists. Send referrals with x-rays attached, track every patient you refer, and get outcome reports back.";
 
 export const metadata: Metadata = {
   title: "Free Dental Referral Software for General Dentists",

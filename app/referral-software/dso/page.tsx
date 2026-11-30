@@ -19,7 +19,7 @@ import type { Faq } from "@/lib/faqs";
 const SITE = "https://www.caselink.net";
 const PATH = "/referral-software/dso";
 const DESCRIPTION =
-  "HIPAA-compliant referral management for DSOs and multi-location dental groups. One referral workflow across every location, with team permissions, multi-location analytics, API access, and a dedicated success manager.";
+  "Referral management for DSOs and dental groups. One HIPAA-compliant referral workflow across every location, with team permissions and multi-location analytics.";
 
 export const metadata: Metadata = {
   title: "Referral Management for DSOs and Dental Groups",

@@ -19,10 +19,10 @@ import { SIGNUP_URL } from "@/lib/urls";
 const SITE = "https://www.caselink.net";
 const PATH = "/dental-referral-management";
 const DESCRIPTION =
-  "CaseLink is HIPAA-compliant dental referral management software where general dentists and specialists refer to each other. Send digital referrals with x-rays attached, track every case, and get outcome reports back. Free for GPs.";
+  "HIPAA-compliant dental referral management software. Dentists and specialists refer to each other, send x-rays, and track every case. Free for GPs.";
 
 export const metadata: Metadata = {
-  title: "Dental Referral Management Software for Dentists and Specialists",
+  title: "Dental Referral Management for Dentists and Specialists",
   description: DESCRIPTION,
   alternates: { canonical: PATH },
   openGraph: {

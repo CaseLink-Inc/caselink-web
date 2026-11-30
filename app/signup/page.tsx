@@ -1,5 +1,16 @@
+import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowRight } from "@/components/icons";
+
+// Stub app shell (the real product is app.caselink.net). Kept out of search:
+// robots.txt already disallows it, and noindex covers any engine that finds
+// it through a link. Self-canonical so it never inherits the home canonical.
+export const metadata: Metadata = {
+  title: "Create an account",
+  alternates: { canonical: "/signup" },
+  robots: { index: false, follow: false },
+};
+
 
 export default function SignupPage() {
   return (

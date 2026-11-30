@@ -134,7 +134,7 @@ export default function Timeline() {
               <div key={s.title} className={`tl-step ${shown[i] ? "in" : ""}`}>
                 <div className={`tl-dot ${glowing[i] ? "lit" : ""}`} />
                 <div className="tl-when">{s.when}</div>
-                <h4 className="tl-title">{s.title}</h4>
+                <h3 className="tl-title">{s.title}</h3>
                 <p className="tl-desc">{s.desc}</p>
               </div>
             ))}

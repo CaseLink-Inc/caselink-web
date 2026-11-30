@@ -462,7 +462,7 @@ section{position:relative;padding:80px 0}
 }
 .big-stat.alt .num{background:linear-gradient(135deg,#1D5FD8,#90F0C5);-webkit-background-clip:text;background-clip:text;color:transparent}
 .big-stat.alt2 .num{background:linear-gradient(135deg,#178A5E,#90F0C5);-webkit-background-clip:text;background-clip:text;color:transparent}
-.big-stat h4{font-size:18px;margin-bottom:8px}
+.big-stat h3{font-size:18px;margin-bottom:8px}
 .big-stat p{font-size:14px;color:#3A4A66;line-height:1.55}
 .big-stat .src{font-size:11px;color:#566479;margin-top:14px;padding-top:14px;border-top:1px solid #F4F7FB;letter-spacing:0.04em;text-transform:uppercase}
 
@@ -1804,7 +1804,7 @@ section{position:relative;padding:80px 0}
 .market-stat-num{display:inline-block;opacity:0;transform:translateY(8px);
   transition:opacity .5s ease,transform .5s ease}
 .market-stat-num.in{opacity:1;transform:translateY(0)}
-.market-stat h4{margin:0 0 8px;font:500 17px/24px var(--font-sans);letter-spacing:-.005em}
+.market-stat h3{margin:0 0 8px;font:500 17px/24px var(--font-sans);letter-spacing:-.005em}
 .market-stat p{margin:0;font:400 14px/22px var(--font-sans);color:#3a4a66}
 
 /* WHERE */
@@ -1932,7 +1932,7 @@ footer.site-footer{position:relative;padding:44px 0;
   background:rgba(255,255,255,.2);margin:0 14px}
 
 /* Column headings are a label, not a heading: Medium caps, tracked. */
-.foot h5{margin-bottom:16px;font:500 12px/16px var(--font-sans);
+.foot h2{margin-bottom:16px;font:500 12px/16px var(--font-sans);
   letter-spacing:.14em;text-transform:uppercase;color:rgba(255,255,255,.95)}
 /* Eight links stacked made the panel twice as tall as it needed to be.
    They flow into two short columns instead. */
@@ -2003,7 +2003,7 @@ footer.site-footer{position:relative;padding:44px 0;
   -webkit-mask-composite:xor;
           mask:linear-gradient(#000 0 0) content-box exclude,linear-gradient(#000 0 0)}
 .contact-form-wrap > *{position:relative;z-index:1}
-.contact-form-wrap h3{margin:0 0 8px;font:500 24px/31px var(--font-sans);letter-spacing:-.01em}
+.contact-form-wrap h2{margin:0 0 8px;font:500 24px/31px var(--font-sans);letter-spacing:-.01em}
 .contact-form-wrap .sub{margin:0 0 28px;font:400 14px/21px var(--font-sans);color:var(--ink-muted,#566479)}
 .form-row{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-bottom:14px}
 .form-group{margin-bottom:14px}
@@ -2166,7 +2166,7 @@ footer.site-footer{position:relative;padding:44px 0;
    read. It carries its own glass, so no tile behind it. */
 .info-card-icon{width:44px;height:44px;flex:none;display:flex;line-height:0}
 .info-card-icon img{width:44px;height:44px;display:block}
-.info-card h4{margin:0 0 2px;font:500 15px/21px var(--font-sans)}
+.info-card h3{margin:0 0 2px;font:500 15px/21px var(--font-sans)}
 .info-card .info-sub{font:500 10px/14px var(--font-sans);letter-spacing:.3em;
   text-transform:uppercase;color:var(--ink-muted,#566479)}
 .info-card p{margin:0;font:400 14px/22px var(--font-sans);color:#3a4a66}
@@ -2538,7 +2538,7 @@ body.mob-open{overflow:hidden}
 
   .big-stat{padding:24px 22px}
   .big-stat .num{font-size:54px;margin-bottom:12px}
-  .big-stat h4{font-size:16px}
+  .big-stat h3{font-size:16px}
   .big-stat p{font-size:13px}
 
   .demo-mockup{min-height:auto;border-radius:16px}
@@ -2656,7 +2656,7 @@ body.mob-open{overflow:hidden}
   .foot-social-sep{margin:0 12px}
   /* 16px was set when the panel held two wide columns. Four narrower
      groups cannot carry a tracked-out "SOLUTIONS" at that size. */
-  .foot h5{font-size:12px;margin-bottom:14px}
+  .foot h2{font-size:12px;margin-bottom:14px}
   .foot-col li{margin-bottom:12px}
   /* The support address is one unbreakable token and ran into the next
      column. It is the only link long enough to need this. */
@@ -3135,7 +3135,7 @@ body.mob-open{overflow:hidden}
 .res-card:hover{transform:translateY(-8px);box-shadow:inset 0 0 0 1px rgba(116,189,245,.85)}
 .res-card .res-thumb{border-radius:0}
 .res-card-body{padding:22px 22px 24px;display:flex;flex-direction:column;flex:1}
-.res-card-body h3{font:500 19px/24px var(--font-sans);letter-spacing:-.015em;color:var(--ink,#10172A);margin:0 0 10px}
+.res-card-body h2,.res-card-body h3{font:500 19px/24px var(--font-sans);letter-spacing:-.015em;color:var(--ink,#10172A);margin:0 0 10px}
 .res-card-body p{font-size:14px;line-height:1.55;color:#3A4A66;margin:0 0 18px;flex:1}
 
 /* ARTICLE */
@@ -3642,7 +3642,7 @@ body.mob-open{overflow:hidden}
   box-shadow:inset 0 0 0 1px rgba(184,217,255,.95),inset 0 1px 0 rgba(255,255,255,.95);
   font:500 17px/1 var(--font-sans);color:var(--blue-deep,#1d5fd8);
   font-variant-numeric:tabular-nums;letter-spacing:.01em}
-.res-slider-card h4{font:500 19px/1.3 var(--font-sans);margin:16px 0 8px;
+.res-slider-card h3{font:500 19px/1.3 var(--font-sans);margin:16px 0 8px;
   color:var(--ink,#10172a);letter-spacing:-.012em}
 .res-slider-card p{font:400 16px/1.7 var(--font-sans);color:var(--ink-2,#3a4a66);margin:0}
 /* Staggered rise, matching the stat strip. */
@@ -3726,7 +3726,7 @@ body.mob-open{overflow:hidden}
 
 /* Related links */
 .res-related{margin-top:48px;padding:24px 26px;background:#F7FAFA;border:1px solid #D3E2F6;border-radius:16px}
-.res-related h4{font:500 11px/15px var(--font-sans);letter-spacing:.14em;text-transform:uppercase;color:var(--ink-muted,#566479);margin:0 0 14px}
+.res-related h3{font:500 11px/15px var(--font-sans);letter-spacing:.14em;text-transform:uppercase;color:var(--ink-muted,#566479);margin:0 0 14px}
 .res-related ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:10px}
 .res-related li a{display:inline-flex;align-items:center;gap:7px;padding:9px 15px;background:#fff;border:0;border-radius:999px;font:500 13.5px/18px var(--font-sans);color:var(--ink,#10172A);text-decoration:none;box-shadow:inset 0 0 0 1px rgba(211,226,246,.9);transition:box-shadow .25s ease,color .25s ease}
 .res-related li a:hover{border-color:rgba(62,142,255,0.3);color:#3E8EFF}
@@ -4591,7 +4591,7 @@ section.geo-sec--dark{
   /* Padding has to clear the radius or the copy crowds the corners. */
   .info-card{padding:22px}
   .info-card-head{margin-bottom:16px}
-  .info-card h4{margin-bottom:4px}
+  .info-card h3{margin-bottom:4px}
   /* 15/23 reads better beside a 15px title than 14/22 did, and
      `text-wrap:pretty` stops a last line like "5." being left on its
      own, which is what made the phone card look broken. */

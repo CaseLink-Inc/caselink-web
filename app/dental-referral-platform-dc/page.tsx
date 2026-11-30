@@ -12,7 +12,7 @@ import Breadcrumbs from "@/components/Breadcrumbs";
 const SITE = "https://www.caselink.net";
 const PAGE_URL = `${SITE}/dental-referral-platform-dc`;
 const DESCRIPTION =
-  "CaseLink is the dental referral platform built in Washington, DC. General dentists and specialists across the DMV send, track, and close referrals in one HIPAA-compliant workspace. Free for GPs.";
+  "The dental referral platform built in Washington, DC. GPs and specialists across the DMV send, track, and close referrals in one HIPAA-compliant workspace.";
 
 export const metadata: Metadata = {
   title: "Dental Referral Platform in Washington, DC",

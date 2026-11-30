@@ -153,7 +153,7 @@ export default function ContactForm() {
 
   return (
     <div className="contact-form-wrap reveal">
-      <h3>Tell us about your practice</h3>
+      <h2>Tell us about your practice</h2>
       <p className="sub">We will get back to you within one business day. Most replies happen the same afternoon.</p>
 
       {submitted ? (

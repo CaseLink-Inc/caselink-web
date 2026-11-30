@@ -53,7 +53,7 @@ export default function ResourceLibrary({ resources }: { resources: Resource[] }
 
         <div className="res-grid">
           {shown.map((r) => (
-            <ResourceCard key={r.slug} r={r} reveal={false} />
+            <ResourceCard key={r.slug} r={r} reveal={false} headingLevel={2} />
           ))}
         </div>
       </div>

@@ -234,7 +234,7 @@ export default async function ResourceArticlePage({
       "@type": "Organization",
       name: "CaseLink",
       url: SITE,
-      logo: { "@type": "ImageObject", url: `${SITE}/logo-mark.svg` },
+      logo: { "@type": "ImageObject", url: `${SITE}/logo-square-512.png`, width: 512, height: 512 },
     },
     mainEntityOfPage: `${SITE}/resources/${r.slug}`,
     articleSection: r.category,
@@ -336,7 +336,7 @@ export default async function ResourceArticlePage({
           {/* Related */}
           {r.related.length > 0 && (
             <aside className="res-related">
-              <h4>Related</h4>
+              <h3>Related</h3>
               <ul>
                 {r.related.map((link) => (
                   <li key={link.href}>
@@ -355,7 +355,7 @@ export default async function ResourceArticlePage({
       {more.length > 0 && (
         <section className="res-more">
           <div className="wrap">
-            <h3 className="res-more-head">More from the library</h3>
+            <h2 className="res-more-head">More from the library</h2>
             <div className="res-grid">
               {more.map((m) => (
                 <ResourceCard key={m.slug} r={m} />
