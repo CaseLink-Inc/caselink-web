@@ -251,6 +251,21 @@ is. Colour may vary per piece; the structure may not.
 
 ## Recent significant changes (most recent first)
 
+- **PageSpeed round 2** (2026-11-30): third-party scripts moved off the
+  critical path. GA4 and the LeadConnector tracker are `lazyOnload`; the
+  chat widget is injected by an inline loader in app/layout.tsx on the first
+  scroll, tap, key or mouse move, or 5 s after load (it brought ~120 KB of
+  scripts, Ionic CSS and a Poppins font from fonts.bunny.net). Nothing may
+  call the widget before it exists. globals.css lost 387 rules and 16
+  keyframes for classes no longer in the code (old demo, messaging,
+  analytics, network and hero mockups); built CSS 40.1 to 33.7 KB gzip, with
+  a computed-style diff of 22 pages at 1280 and 390 px showing zero changes.
+  Classes built in template strings (roi-stat--, pin--, res-tiles--,
+  res-figure-side-) look unused to a text search; keep them. Left on
+  purpose: experimental.inlineCss (Next sends the CSS twice, so ~90 KB more
+  HTML per page), the orbit z-index and beam stroke-dashoffset animations
+  (unscored, and they are the design), Next's built-in polyfills (14 KiB,
+  not configurable), and the tracker's unminified file (LeadConnector's).
 - **PageSpeed mobile fixes** (2026-11-30): mobile LCP was 7.4s with a
   1.2s render delay, because ten Satoshi OTF faces (~500 KB) were preloaded
   ahead of the hero. Now five WOFF2 faces (~134 KB): Regular, Italic (for

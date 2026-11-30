@@ -184,13 +184,14 @@ export default function RootLayout({
         <ScrollReset />
         <Calendly />
 
-        {/* Google Analytics 4 (gtag.js). afterInteractive so it loads once
-            the page is interactive without blocking first paint. */}
+        {/* Google Analytics 4 (gtag.js). lazyOnload: it still records every
+            visit, but after the page has loaded, because on mobile its
+            195 KB and two long tasks were holding up the page (PageSpeed). */}
         <Script
           src={`https://www.googletagmanager.com/gtag/js?id=${GA_MEASUREMENT_ID}`}
-          strategy="afterInteractive"
+          strategy="lazyOnload"
         />
-        <Script id="ga4-init" strategy="afterInteractive">
+        <Script id="ga4-init" strategy="lazyOnload">
           {`window.dataLayer = window.dataLayer || [];
 function gtag(){dataLayer.push(arguments);}
 gtag('js', new Date());
@@ -200,25 +201,33 @@ gtag('config', '${GA_MEASUREMENT_ID}');`}
         {/* LeadConnector CRM tracker (served from the branded
             links.caselink.net subdomain). Reports form submissions into the
             CRM so follow-up sequences start automatically. The tracking ID
-            is CaseLink-specific. Do not change it. */}
+            is CaseLink-specific. Do not change it. lazyOnload: the file is
+            105 KB unminified and is only needed by the time a form is sent. */}
         <Script
           src="https://links.caselink.net/js/external-tracking.js"
           data-tracking-id="tk_a9be11cdd564409692faee1ea3a35f43"
-          strategy="afterInteractive"
+          strategy="lazyOnload"
         />
 
         {/* LeadConnector live chat widget ("CaseLink"), answered by the
-            CaseLink Intro Booking Bot in the CRM. lazyOnload so it never
-            competes with first paint. The widget ID is CaseLink-specific.
-            The setup script runs first: fresh chat on every page load and
-            a spin-in for the launcher button. */}
+            CaseLink Intro Booking Bot in the CRM. The setup script runs
+            first: fresh chat on every page load, a spin-in for the launcher
+            button, and alt text for its logo. The widget itself (about
+            120 KB of scripts, plus Ionic CSS and a Poppins font) waits for
+            the visitor's first scroll, tap, key or mouse move, or 5 seconds
+            after load, so it never competes with first paint (PageSpeed).
+            The widget ID is CaseLink-specific. */}
         <Script src="/chat-widget-setup.js" strategy="afterInteractive" />
-        <Script
-          src="https://widgets.leadconnectorhq.com/loader.js"
-          data-resources-url="https://widgets.leadconnectorhq.com/chat-widget/loader.js"
-          data-widget-id="6ae0d9536118072e0e2c589f"
-          strategy="lazyOnload"
-        />
+        <Script id="chat-widget-loader" strategy="afterInteractive">
+          {`(function(){var done=false,ev=["scroll","pointerdown","pointermove","keydown","touchstart"];
+function load(){if(done)return;done=true;ev.forEach(function(e){removeEventListener(e,load,{passive:true})});
+var s=document.createElement("script");s.src="https://widgets.leadconnectorhq.com/loader.js";
+s.setAttribute("data-resources-url","https://widgets.leadconnectorhq.com/chat-widget/loader.js");
+s.setAttribute("data-widget-id","6ae0d9536118072e0e2c589f");s.async=true;document.body.appendChild(s)}
+ev.forEach(function(e){addEventListener(e,load,{passive:true,once:true})});
+function later(){setTimeout(load,5000)}
+if(document.readyState==="complete")later();else addEventListener("load",later,{once:true})})();`}
+        </Script>
       </body>
     </html>
   );
