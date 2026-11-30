@@ -60,7 +60,7 @@ export default function DashboardPage() {
             </div>
           </aside>
 
-          <main className="dash-main">
+          <div className="dash-main">
             <div className="dash-head">
               <div>
                 <h1>Good morning, Dr. Chen</h1>
@@ -99,7 +99,7 @@ export default function DashboardPage() {
                 </div>
               ))}
             </div>
-          </main>
+          </div>
         </div>
       </div>
     </section>

@@ -114,6 +114,12 @@
       root.appendChild(s);
     }
     function nested() {
+      // The widget ships its launcher logo and avatars without alt text,
+      // which PageSpeed flags under SEO and Accessibility. The launcher
+      // logo gets a name; any other image left bare is marked decorative.
+      root.querySelectorAll("img:not([alt])").forEach(function (img) {
+        img.alt = img.closest("#lc_text-widget--btn") ? "Chat with CaseLink AI" : "";
+      });
       root.querySelectorAll("*").forEach(function (el) {
         if (el.shadowRoot && !el.shadowRoot.getElementById("cl-launcher-motion")) style(el.shadowRoot);
       });

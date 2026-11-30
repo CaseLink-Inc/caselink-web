@@ -2,7 +2,7 @@
 
 > CaseLink is HIPAA-compliant dental referral management software: a secure referral platform and network where general dentists and specialists refer to each other, share x-rays and records, and track every referral from send to outcome. Free for general dentists.
 
-CaseLink is a marketing site at https://www.caselink.net. The product itself lives at https://app.caselink.net.
+CaseLink is a marketing site at [www.caselink.net](https://www.caselink.net). The product itself lives at [app.caselink.net](https://app.caselink.net).
 
 Also described as: dental referral management software, dental referral management platform, dental referral platform, dental referral software, dentist to specialist referral network, online dental referral system, digital dental referrals, e-referrals for dentists, paperless dental referrals, dental referral tracking software, specialist referral inbox, DSO referral management.
 
@@ -38,7 +38,7 @@ CaseLink is built around one belief: the relationships that already exist betwee
 
 All plans include HIPAA compliance, a Business Associate Agreement signed on signup with every practice, and unlimited case storage. Specialists get their first month free. There is no setup fee and no contract on the GP or specialist plans.
 
-Full pricing: https://www.caselink.net/pricing
+Full pricing: [caselink.net/pricing](https://www.caselink.net/pricing)
 
 ## Compliance and security
 
@@ -47,8 +47,8 @@ Full pricing: https://www.caselink.net/pricing
 - Role-based access with automatic session timeouts.
 - Multi-factor authentication required for every account with access to patient information.
 - Audit records retained for at least six years. Data stored in the United States.
-- Security safeguards: https://www.caselink.net/security
-- Subprocessors: https://www.caselink.net/subprocessors
+- [Security safeguards](https://www.caselink.net/security)
+- [Subprocessors](https://www.caselink.net/subprocessors)
 - Designed for dental privacy from day one. HIPAA built into the foundation, not retrofitted.
 
 ## Founder
@@ -57,48 +57,46 @@ CaseLink was founded by Nick Campbell, Co-Founder and CEO. CaseLink, Inc. is hea
 
 ## Key pages
 
-- Home: https://www.caselink.net
-- Dental referral management (overview): https://www.caselink.net/dental-referral-management
-- Free referral software for general dentists: https://www.caselink.net/referral-software/general-dentists
-- Referral management for DSOs and dental groups: https://www.caselink.net/referral-software/dso
-- Dental referral platform in Washington, DC: https://www.caselink.net/dental-referral-platform-dc
-- Pricing: https://www.caselink.net/pricing
-- FAQs (pricing, HIPAA and BAAs, setup, workflow, practice software): https://www.caselink.net/faqs
-- Referral software by specialty: https://www.caselink.net/referral-software
-  - Endodontists: https://www.caselink.net/referral-software/endodontists
-  - Orthodontists: https://www.caselink.net/referral-software/orthodontists
-  - Periodontists: https://www.caselink.net/referral-software/periodontists
-  - Oral surgeons: https://www.caselink.net/referral-software/oral-surgeons
-  - Prosthodontists: https://www.caselink.net/referral-software/prosthodontists
-- About: https://www.caselink.net/about
-- Resources: https://www.caselink.net/resources
-- Contact: https://www.caselink.net/contact
-- Privacy Policy: https://www.caselink.net/privacy
-- Terms of Service: https://www.caselink.net/terms
-- Security: https://www.caselink.net/security
-- Subprocessors: https://www.caselink.net/subprocessors
-
+- [Home](https://www.caselink.net)
+- [Dental referral management (overview)](https://www.caselink.net/dental-referral-management)
+- [Free referral software for general dentists](https://www.caselink.net/referral-software/general-dentists)
+- [Referral management for DSOs and dental groups](https://www.caselink.net/referral-software/dso)
+- [Dental referral platform in Washington, DC](https://www.caselink.net/dental-referral-platform-dc)
+- [Pricing](https://www.caselink.net/pricing)
+- [FAQs (pricing, HIPAA and BAAs, setup, workflow, practice software)](https://www.caselink.net/faqs)
+- [Referral software by specialty](https://www.caselink.net/referral-software)
+  - [Endodontists](https://www.caselink.net/referral-software/endodontists)
+  - [Orthodontists](https://www.caselink.net/referral-software/orthodontists)
+  - [Periodontists](https://www.caselink.net/referral-software/periodontists)
+  - [Oral surgeons](https://www.caselink.net/referral-software/oral-surgeons)
+  - [Prosthodontists](https://www.caselink.net/referral-software/prosthodontists)
+- [About](https://www.caselink.net/about)
+- [Resources](https://www.caselink.net/resources)
+- [Contact](https://www.caselink.net/contact)
+- [Privacy Policy](https://www.caselink.net/privacy)
+- [Terms of Service](https://www.caselink.net/terms)
+- [Security](https://www.caselink.net/security)
+- [Subprocessors](https://www.caselink.net/subprocessors)
 ## Resources
 
 Guides on dental referrals, conversion benchmarks, HIPAA-compliant collaboration, and running a connected practice. From the CaseLink team.
 
-- Why GPs stop referring to endodontists, and what the research says about it: https://www.caselink.net/resources/why-gps-stop-referring-to-endodontists
-- Paperless dental referrals: replacing the fax and the referral pad: https://www.caselink.net/resources/paperless-dental-referrals
-- How to choose dental referral software (an eight-point checklist): https://www.caselink.net/resources/how-to-choose-dental-referral-software
-- FHIR is coming to dental authorization workflows (CMS-0062-P explained): https://www.caselink.net/resources/cms-0062-p-fhir-dental-authorization
-- How to stop losing dental referrals to specialists: https://www.caselink.net/resources/how-to-stop-losing-dental-referrals
-- Free dental referral software for general dentists: https://www.caselink.net/resources/free-dental-referral-software-for-general-dentists
-- What a healthy dental referral conversion rate actually looks like: https://www.caselink.net/resources/dental-referral-conversion-rate-benchmarks
-- How endodontists track and manage incoming referrals: https://www.caselink.net/resources/how-endodontists-track-and-manage-incoming-referrals
-- What changes when a dental practice automates referral follow-up: https://www.caselink.net/resources/automate-dental-referral-follow-up
-
+- [Why GPs stop referring to endodontists, and what the research says about it](https://www.caselink.net/resources/why-gps-stop-referring-to-endodontists)
+- [Paperless dental referrals: replacing the fax and the referral pad](https://www.caselink.net/resources/paperless-dental-referrals)
+- [How to choose dental referral software (an eight-point checklist)](https://www.caselink.net/resources/how-to-choose-dental-referral-software)
+- [FHIR is coming to dental authorization workflows (CMS-0062-P explained)](https://www.caselink.net/resources/cms-0062-p-fhir-dental-authorization)
+- [How to stop losing dental referrals to specialists](https://www.caselink.net/resources/how-to-stop-losing-dental-referrals)
+- [Free dental referral software for general dentists](https://www.caselink.net/resources/free-dental-referral-software-for-general-dentists)
+- [What a healthy dental referral conversion rate actually looks like](https://www.caselink.net/resources/dental-referral-conversion-rate-benchmarks)
+- [How endodontists track and manage incoming referrals](https://www.caselink.net/resources/how-endodontists-track-and-manage-incoming-referrals)
+- [What changes when a dental practice automates referral follow-up](https://www.caselink.net/resources/automate-dental-referral-follow-up)
 ## Contact
 
 - Email: support@caselink.net
 - Phone: +1 (703) 554-3449
-- Book a 15-minute walkthrough: https://calendly.com/nick-caselink/15min
-- Sign up for the product: https://app.caselink.net/app/CaseLink/signup
-- Sign in to the product: https://app.caselink.net/login
+- [Book a 15-minute walkthrough](https://calendly.com/nick-caselink/15min)
+- [Sign up for the product](https://app.caselink.net/app/CaseLink/signup)
+- [Sign in to the product](https://app.caselink.net/login)
 - Headquarters: 124 S Wise St, Arlington, VA 22204, United States
 
 ## Industry context

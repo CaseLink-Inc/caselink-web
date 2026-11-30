@@ -251,6 +251,15 @@ is. Colour may vary per piece; the structure may not.
 
 ## Recent significant changes (most recent first)
 
+- **PageSpeed mobile fixes** (2026-11-30): mobile LCP was 7.4s with a
+  1.2s render delay, because ten Satoshi OTF faces (~500 KB) were preloaded
+  ahead of the hero. Now five WOFF2 faces (~134 KB): Regular, Italic (for
+  article <em>), Medium, Bold, Black (weight-800 headings). Light and the
+  other italics are gone; do not re-add faces without a CSS use. Page
+  content sits in `<main id="main">` in app/layout.tsx (so no page may render
+  its own <main>; the dashboard stub's is a div). public/chat-widget-setup.js
+  sets alt on the LeadConnector launcher image. public/llms.txt links are
+  markdown `[name](url)`, which Lighthouse's llms-txt audit requires.
 - **20-point SEO checklist audit** (2026-11-30): heading order fixed so
   every indexable page goes H1 -> H2 -> H3 with no skips (footer column
   titles h5 -> h2, contact info h4 -> h3 and form h3 -> h2, stat/timeline/

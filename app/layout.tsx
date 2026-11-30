@@ -8,20 +8,21 @@ import ScrollReset from "@/components/ScrollReset";
 import Calendly from "@/components/Calendly";
 import "./globals.css";
 
+// Only the faces the site renders, as WOFF2 (about 134 KB in all, down from
+// ten OTF files at about 500 KB). next/font preloads every face listed here,
+// and on mobile they competed with the hero for bandwidth (PageSpeed LCP).
+// Light is unused. Italic appears only as <em> in articles, so the other
+// italics fall back to synthesized slant. Black renders the two weight-800
+// headings (.nf-code, .res-featured-body h2).
 const satoshi = localFont({
   variable: "--font-satoshi",
   display: "swap",
   src: [
-    { path: "../public/fonts/Satoshi-Light.otf", weight: "300", style: "normal" },
-    { path: "../public/fonts/Satoshi-LightItalic.otf", weight: "300", style: "italic" },
-    { path: "../public/fonts/Satoshi-Regular.otf", weight: "400", style: "normal" },
-    { path: "../public/fonts/Satoshi-Italic.otf", weight: "400", style: "italic" },
-    { path: "../public/fonts/Satoshi-Medium.otf", weight: "500", style: "normal" },
-    { path: "../public/fonts/Satoshi-MediumItalic.otf", weight: "500", style: "italic" },
-    { path: "../public/fonts/Satoshi-Bold.otf", weight: "700", style: "normal" },
-    { path: "../public/fonts/Satoshi-BoldItalic.otf", weight: "700", style: "italic" },
-    { path: "../public/fonts/Satoshi-Black.otf", weight: "900", style: "normal" },
-    { path: "../public/fonts/Satoshi-BlackItalic.otf", weight: "900", style: "italic" },
+    { path: "../public/fonts/Satoshi-Regular.woff2", weight: "400", style: "normal" },
+    { path: "../public/fonts/Satoshi-Italic.woff2", weight: "400", style: "italic" },
+    { path: "../public/fonts/Satoshi-Medium.woff2", weight: "500", style: "normal" },
+    { path: "../public/fonts/Satoshi-Bold.woff2", weight: "700", style: "normal" },
+    { path: "../public/fonts/Satoshi-Black.woff2", weight: "900", style: "normal" },
   ],
 });
 
@@ -177,7 +178,7 @@ export default function RootLayout({
       </head>
       <body>
         <Nav />
-        {children}
+        <main id="main">{children}</main>
         <Footer />
         <RevealInit />
         <ScrollReset />
