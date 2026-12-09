@@ -251,6 +251,21 @@ is. Colour may vary per piece; the structure may not.
 
 ## Recent significant changes (most recent first)
 
+- **Home testimonials** (2026-12-09): `components/home/Testimonials.tsx`
+  between ROI and Pricing. Two verbatim quotes (Northern Virginia
+  Orthodontics, Costa Dentistry), never edited, no invented names or
+  ratings. Cards are the locked `.cl-glass` as is, straight on the light
+  ground with NO artwork or gradient panel behind them (user rejected the
+  satin curve as a repeat of /contact, E02 satin steps as the same satin
+  family and pixelated when stretched, and a G1 Seamless panel because it
+  pulled focus off the words). Glass is the one accent: plain-ink
+  headline, closing lines flat blue-deep, a blue-to-white rule above each
+  logo. Second card follows the first in on scroll, hover lifts the card
+  and draws the rule out. Logos in `public/testimonials/` are ink on
+  transparent (the originals were black on white and showed a white box).
+  Styles are in `components/home/testimonials.css`, imported by the
+  component, because the long-running dev server stopped reloading
+  globals.css. Add a third quote as one more entry in the array.
 - **PageSpeed round 3** (2026-11-30): mobile was 86 with LCP 3.3-3.8s, the
   hero image waiting ~1.2s to paint after it had downloaded. Calendly's
   widget.css was a render-blocking stylesheet on a third-party origin in
@@ -681,8 +696,9 @@ is. Colour may vary per piece; the structure may not.
   Capterra/G2/Software Advice listings went live, keep posting GBP
   updates (~1 article/week), send the press pitch, ask pilot practices
   for backlinks, watch Search Console impressions.
-- **Customer testimonials with `Review` JSON-LD**: when pilot practices
-  go live and have quotes, this adds star ratings to search results.
+- **Customer testimonials with `Review` JSON-LD**: the home section is
+  live (2026-12-09) but has no ratings, and Google shows no stars for
+  self-serving reviews on a business's own site, so no markup was added.
 - **Blog routine → cloud** (optional): the local launchd job only runs
   when the Mac is awake; move to a cloud Routine once the routine
   files live in a git repo.
