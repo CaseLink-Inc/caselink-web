@@ -48,4 +48,6 @@ Going paperless does not need a big project. It works best in small steps.
 
 CaseLink is a HIPAA-compliant dental referral management platform where general dentists and specialists refer to each other. General dentists use it for free, with unlimited referrals and no credit card. Sending a referral takes under three minutes, and setup takes under 30 minutes, with nothing to install. CaseLink runs in the browser alongside Dentrix, Eaglesoft, Open Dental, and other practice management systems, and it signs a Business Associate Agreement on signup with every practice.
 
+The switch is already under way across the Washington, D.C. region. Practices have sent more than 300 referrals through CaseLink since its spring 2026 launch, and one referral relationship on its own has produced more than 25 treatment starts ([CaseLink announcement on AP News, December 2026](https://apnews.com/press-release/ein-presswire-newsmatics/press-release-e3206a07d878580f3da2b6bf61216df3)).
+
 If the office you refer to is not on CaseLink yet, you can invite them from the referral screen in under a minute. Once your main referral partners are on, the paper pad becomes a backup.

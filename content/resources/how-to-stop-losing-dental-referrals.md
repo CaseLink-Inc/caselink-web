@@ -48,6 +48,8 @@ The fix is not more phone calls or better fax machines or more disciplined staff
 
 [CaseLink](https://www.caselink.net) connects the GP and the specialist around one shared case. The referral is created digitally, the specialist receives it in a structured inbox, and both offices share a timeline that runs from intake through treatment. It is HIPAA aligned, with secure messaging and file sharing inside each case and a six-stage pipeline: Referral Received, Patient Outreach, Consultation Scheduled, Consultation Completed, Treatment Accepted, and Treatment Declined or Archived. Both sides see the same stages in real time.
 
+That closed loop is running in practices now. More than 300 referrals have moved through CaseLink since its spring 2026 launch, and a single referral relationship has already produced more than 25 treatment starts ([CaseLink announcement on AP News, December 2026](https://apnews.com/press-release/ein-presswire-newsmatics/press-release-e3206a07d878580f3da2b6bf61216df3)).
+
 For general dentists, CaseLink is free. No trial, no credit card, no gate on the core workflow. The GP sends the referral, tracks it, and talks to the specialist in a shared workspace at [app.caselink.net](https://app.caselink.net). For specialists, it is $299 a month with a 10 percent annual discount, and one recovered case usually pays for the year.
 
 If your practice sends referrals and cannot say how many became treatment, that is not a discipline problem. It is a structural one. The referral leaves the desk and disappears into a space no one can see. Replacing that space with a shared workspace costs nothing on the GP side. Start with a free account at [CaseLink](https://www.caselink.net).
