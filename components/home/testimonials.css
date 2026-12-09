@@ -1,0 +1,74 @@
+/* =====================================================================
+   Testimonials (components/home/Testimonials.tsx)
+   Locked product glass (.cl-glass) straight on the light page ground,
+   with nothing behind it to pull the eye off the words. The glass is the one accent, so the headline has
+   no landing phrase. Closing lines are flat blue-deep. No shadows.
+
+   Imported by the component rather than written into globals.css: the
+   long-running dev server stopped reloading globals.css on 2026-12-09,
+   and a component stylesheet is picked up without a restart.
+   ===================================================================== */
+.tm-sec{position:relative;padding:var(--space-7,104px) 0;
+  background:linear-gradient(180deg,#e2f7ef 0%,#f5f9ff 40%,#f5f9ff 100%)}
+
+.tm-head{text-align:center;max-width:720px;margin:0 auto 52px}
+.tm-head h2{margin:16px 0 0;font:400 46px/1.08 var(--font-sans);letter-spacing:-.03em}
+
+.tm-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.tm-cell{display:flex}
+
+/* The locked .cl-glass as is: its own standard body, edge, sheen and
+   blur. Only the radius is set here. */
+.tm-card{--glass-r:28px;
+  flex:1;display:flex;flex-direction:column;margin:0;padding:48px 52px 44px;
+  transition:transform .5s var(--motion-ease,cubic-bezier(.22,.9,.32,1)),background .5s ease}
+
+/* A typographic quote mark, not an icon: Satoshi Medium in blue. */
+.tm-q{display:block;height:36px;margin-bottom:26px;
+  font:500 76px/1 var(--font-sans);color:var(--blue,#3e8eff)}
+
+.tm-quote{margin:0;flex:1}
+.tm-quote p{margin:0;font:400 20px/32px var(--font-sans);color:var(--ink,#10172a)}
+.tm-quote p + p{margin-top:12px}
+.tm-close{color:var(--blue-deep,#1d5fd8);font-weight:500}
+
+.tm-by{margin-top:40px}
+/* The rule above the logo: blue fading out to white, drawing out to
+   full width on hover. */
+.tm-rule{display:block;height:2px;width:100%;margin-bottom:26px;border-radius:2px;
+  background:linear-gradient(90deg,var(--blue,#3e8eff) 0%,#ffffff 100%);
+  transform-origin:0 50%;transform:scaleX(.5);
+  transition:transform .7s var(--motion-ease,cubic-bezier(.22,.9,.32,1))}
+.tm-logo{display:block;width:auto;height:40px}
+.tm-cell:first-child .tm-logo{height:36px}
+
+@media (hover:hover){
+  .tm-card:hover{transform:translateY(-6px)}
+  .tm-card:hover .tm-rule{transform:scaleX(1)}
+}
+
+@media (max-width:1100px){
+  .tm-card{padding:40px 40px 38px}
+  .tm-quote p{font-size:17px;line-height:27px}
+}
+@media (max-width:900px){
+  .tm-sec{padding:72px 0 88px}
+  .tm-head{margin-bottom:36px}
+  .tm-head h2{font-size:36px}
+  .tm-grid{grid-template-columns:1fr;gap:20px}
+}
+@media (max-width:640px){
+  .tm-sec{padding:56px 0 72px}
+  .tm-head h2{font-size:30px}
+  .tm-card{padding:30px 24px 28px}
+  .tm-q{height:28px;font-size:60px;margin-bottom:16px}
+  .tm-quote p{font-size:16px;line-height:25px}
+  .tm-by{margin-top:28px}
+  .tm-rule{margin-bottom:20px}
+  .tm-logo{height:34px}
+  .tm-cell:first-child .tm-logo{height:30px}
+}
+@media (prefers-reduced-motion:reduce){
+  .tm-card,.tm-rule{transition:none}
+  .tm-card:hover{transform:none}
+}

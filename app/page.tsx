@@ -4,6 +4,7 @@ import Network from "@/components/home/Network";
 import ForWho from "@/components/home/ForWho";
 import Trust from "@/components/home/Trust";
 import Roi from "@/components/home/Roi";
+import Testimonials from "@/components/home/Testimonials";
 import Pricing from "@/components/home/Pricing";
 import Faq, { faqs } from "@/components/home/Faq";
 import CtaBand from "@/components/home/CtaBand";
@@ -99,6 +100,7 @@ export default function HomePage() {
       <ForWho />
       <Trust />
       <Roi />
+      <Testimonials />
       <Pricing />
       <Faq />
       <CtaBand
