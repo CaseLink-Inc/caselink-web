@@ -151,6 +151,8 @@ const organizationJsonLd = {
     "https://www.instagram.com/caselinkinc/",
     "https://www.linkedin.com/company/caselinknet/",
     "https://www.google.com/maps?cid=12643817021776002590",
+    "https://www.wikidata.org/wiki/Q142442960",
+    "https://www.crunchbase.com/organization/caselink-9795",
   ],
 };
 
